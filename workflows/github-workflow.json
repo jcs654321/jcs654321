@@ -1,0 +1,51 @@
+{
+  "name": "github-workflow",
+  "description": "Complete GitHub processing workflow with optimizations",
+  "nodes": [
+    {
+      "id": "github-fetch",
+      "type": "github",
+      "config": {
+        "path": "prompts/tasks",
+        "branch": "main"
+      }
+    },
+    {
+      "id": "parse-files",
+      "type": "parser",
+      "config": {}
+    },
+    {
+      "id": "openai-process",
+      "type": "openai",
+      "config": {
+        "prompt": "Analyze and summarize this content. Extract key information and provide insights."
+      }
+    },
+    {
+      "id": "upload-to-drive",
+      "type": "drive",
+      "config": {
+        "batchSize": 10,
+        "batchDelay": 5000
+      }
+    },
+    {
+      "id": "notify-telegram",
+      "type": "telegram",
+      "config": {}
+    },
+    {
+      "id": "log-to-sheets",
+      "type": "sheets",
+      "config": {}
+    },
+    {
+      "id": "archive-results",
+      "type": "archive",
+      "config": {
+        "path": "./archive"
+      }
+    }
+  ]
+}

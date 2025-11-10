@@ -1,0 +1,27 @@
+{
+  "name": "workflow-pipeline",
+  "version": "1.0.0",
+  "description": "Optimized workflow pipeline with batch processing and webhook support",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "webhook": "node src/triggers/webhook-server.js"
+  },
+  "keywords": [
+    "workflow",
+    "pipeline",
+    "automation"
+  ],
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

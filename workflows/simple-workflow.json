@@ -1,0 +1,26 @@
+{
+  "name": "simple-workflow",
+  "description": "Simplified workflow for testing",
+  "nodes": [
+    {
+      "id": "github-fetch",
+      "type": "github",
+      "config": {
+        "path": "prompts/tasks/test_prompt.json",
+        "branch": "claude/optimize-workflow-pipeline-011CUzydgtnxTjJwbunx2qHA"
+      }
+    },
+    {
+      "id": "parse-files",
+      "type": "parser",
+      "config": {}
+    },
+    {
+      "id": "archive-results",
+      "type": "archive",
+      "config": {
+        "path": "./archive"
+      }
+    }
+  ]
+}
