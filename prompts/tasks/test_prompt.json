@@ -1,0 +1,8 @@
+{
+  "title": "Proof-of-life test",
+  "instruction": "Summarize this file name and confirm pipeline is live.",
+  "inputs": {
+    "source": "github",
+    "file": "prompts/tasks/test_prompt.json"
+  }
+}
